@@ -1,6 +1,7 @@
 import './globals.css'
 import type {Metadata} from 'next'
 import {Inter} from 'next/font/google'
+import Header from "@/src/app/header";
 
 const inter = Inter({subsets: ['latin']})
 
@@ -16,7 +17,17 @@ export default function RootLayout({
 }) {
     return (
         <html lang="en">
+        <head>
+            <meta charSet="UTF-8"/>
+            <meta name="viewport"
+                  content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"/>
+            <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+            <link rel="stylesheet" href="style.css"/>
+
+            <title>Modake | Money Diary</title>
+        </head>
         <body className={inter.className}>
+        <Header/>
         {children}
         </body>
         </html>
