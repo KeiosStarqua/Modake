@@ -1,0 +1,141 @@
+nav {
+    margin: auto;
+    max-width: 1600px;
+    border-style: solid;
+    border-color: rgb(231 231 239 / 1);
+    border-width: 0;
+    border-bottom-width: 1px;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 3;
+}
+
+#nav-left a img {
+    height: 30px;
+}
+
+.dropdown {
+    position: absolute;
+    display: block;
+    visibility: collapse;
+    z-index: 1;
+    top: 100%;
+    background: #ffffff;
+    border-radius: 5px 5px 5px 5px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.dropdown-content {
+    left-margin: 2;
+}
+
+.fa-angle-down {
+    padding-left: 10px; /* Thêm khoảng cách giữa icon và chữ */
+}
+
+#nav__container {
+    display: inline-flex;
+    width: 100%;
+}
+
+.nav__main {
+    display: inline-flex;
+}
+
+#nav-left {
+    justify-content: right;
+}
+
+#nav-right {
+    justify-content: right;
+}
+
+.nav__item {
+    padding: 0.5rem 1rem;
+    margin: 10px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.nav__item--down-arrow {
+    height: 20px;
+    width: 20px;
+    min-height: 20px;
+    min-width: 20px;
+    padding-top: 2px;
+    padding-left: 0.1rem;
+}
+
+.nav__item--expend {
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    margin: 10px;
+    border-radius: 0.5rem;
+
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.nav__button:hover {
+    background-color: #f2f2f2;
+}
+
+/* Chọn các nút <button> có class là .nav__button
+ * - bg-color: trong suốt
+ * - border: không
+ */
+button.nav__button {
+    background-color: transparent;
+    border: none;
+}
+
+/*
+ * Chọn logo của remnote
+ * - để margin-right  thật lớn, kết hợp với max-width của nav
+ * tạo ra kết qua là nav sẽ nằm sát qua bên phải
+ */
+.remnote-logo {
+    text-decoration-line: none;
+    margin-right: auto; /* auto giúp #nav-right nằm sát bên phải */
+}
+
+/* Chọn nút màu xanh dương
+ * - Bo góc
+ * - ẩn đường viền
+ */
+.btn--blue {
+    cursor: pointer;
+    color: white;
+    background-color: #3668FF;
+    margin: auto;
+    border-radius: 0.5rem;
+    border: none;
+    height: 40px;
+    font-weight: 500;
+    font-size: 16px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center
+}
+
+.btn--blue:hover {
+    background-color: #2156DB;
+}
+
+.btn--nav {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+a {
+    text-decoration-line: none;
+    color: inherit;
+}

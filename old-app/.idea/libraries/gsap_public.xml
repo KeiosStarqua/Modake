@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gsap-public">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/gsap-public.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
