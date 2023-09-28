@@ -4,10 +4,12 @@ function NavItem(
     {href, text}: { href: string, text: string }
 ) {
     return (
-        <div className="nav__item nav__button bg-[#3668FF]">
-            <a href={href}>
+        <div className={
+            'nav__item nav__button bg-[#3668FF] hover:bg-[#2156DB] text-white'
+        }>
+            <Link href={href}>
                 {text}
-            </a>
+            </Link>
         </div>
     );
 }
@@ -44,9 +46,8 @@ export default function Header() {
                         <NavItem href={'/logout'} text="Logout"/>
                         <NavItem href={'/login'} text="Log in"/>
                     </div>
-                    <button id="go-to-app" className="btn--blue nav__item">
-                        Go to app
-                    </button>
+                    <NavItem href={'/app'} text="Go to app"/>
+                    <NavItem href={'/login'} text="Log in"/>
                     <button id="signup-on-nav" className="btn--blue nav__item">
                         <a href="${this.hrefToSignUp}">Sign up</a>
                     </button>
