@@ -1,3 +1,17 @@
+import Link from "next/link";
+
+function NavItem(
+    {href, text}: { href: string, text: string }
+) {
+    return (
+        <div className="nav__item nav__button">
+            <a href={href}>
+                {text}
+            </a>
+        </div>
+    );
+}
+
 export default function Header() {
     return (
         <nav>
@@ -24,11 +38,9 @@ export default function Header() {
                             </div>
                         </div>
 
-                        <div id="download" className="nav__button nav__item">
-                            <a href="${this.hrefToDownload}">Download</a>
-                        </div>
+                        <NavItem href={'/blog'} text="Download"/>
                         <div id="pricing" className="nav__item nav__button">
-                            <a href="${this.hrefToPricing}">Pricing</a>
+                            <Link href="${this.hrefToPricing}">Pricing</Link>
                         </div>
                         <div id="company" className="nav__item nav__button">
                             <a href="${this.hrefToAbout}">Company</a>
