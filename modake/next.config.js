@@ -1,4 +1,10 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {}
+const nextConfig = {
+    images: {
+        domains: [
+            'www.remnote.com'
+        ]
+    }
+}
 
 module.exports = nextConfig
