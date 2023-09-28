@@ -48,9 +48,7 @@ export default function Header() {
                     </div>
                     <NavItem href={'/app'} text="Go to app"/>
                     <NavItem href={'/login'} text="Log in"/>
-                    <button id="signup-on-nav" className="btn--blue nav__item">
-                        <a href="${this.hrefToSignUp}">Sign up</a>
-                    </button>
+                    <NavItem href={'/signup'} text="Sign up"/>
                     <div id="burger" className="nav__item">
                         <div></div>
                         <div></div>
