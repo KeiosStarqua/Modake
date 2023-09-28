@@ -4,7 +4,7 @@ function NavItem(
     {href, text}: { href: string, text: string }
 ) {
     return (
-        <div className="nav__item nav__button">
+        <div className="nav__item nav__button bg-[#3668FF]">
             <a href={href}>
                 {text}
             </a>
@@ -39,18 +39,10 @@ export default function Header() {
                         </div>
 
                         <NavItem href={'/blog'} text="Download"/>
-                        <div id="pricing" className="nav__item nav__button">
-                            <Link href="${this.hrefToPricing}">Pricing</Link>
-                        </div>
-                        <div id="company" className="nav__item nav__button">
-                            <a href="${this.hrefToAbout}">Company</a>
-                        </div>
-                        <div id="logout" className="nav__item nav__button">
-                            <a href="${this.hrefToHome}">Logout</a>
-                        </div>
-                        <div id="login" className="nav__item nav__button">
-                            <a href="${this.hrefToLogin}">Log in</a>
-                        </div>
+                        <NavItem href={'/pricing'} text="Pricing"/>
+                        <NavItem href={'/about'} text="Company"/>
+                        <NavItem href={'/logout'} text="Logout"/>
+                        <NavItem href={'/login'} text="Log in"/>
                     </div>
                     <button id="go-to-app" className="btn--blue nav__item">
                         Go to app
