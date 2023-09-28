@@ -5,6 +5,7 @@ import Header from "@/src/app/header";
 
 import '../../public/style.css'
 import '../../public/nav.css'
+import React from "react";
 
 const inter = Inter({subsets: ['latin']})
 
@@ -24,8 +25,7 @@ export default function RootLayout({
             <meta charSet="UTF-8"/>
             <meta name="viewport"
                   content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"/>
-            <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
-            <link rel="stylesheet" href="style.css"/>
+            <meta content="ie=edge"/>
 
             <title>Modake | Money Diary</title>
         </head>
